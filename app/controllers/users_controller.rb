@@ -16,7 +16,7 @@ class UsersController < ApplicationController
       email: params[:email] || "#{Faker::Name.name}@gmail.com",
       password: params[:password],
       password_confirmation: params[:password_confirmation],
-      user_role: params[:user_role] || "user"
+      user_role: "user"
     )
 
     if user.save
